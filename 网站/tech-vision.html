@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="感知、定位、规划与决策">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="算法组 · CQuick">
+<meta property="og:description" content="感知、定位、规划与决策">
+<title>算法组 · CQuick</title>
+<link rel="icon" href="assets/img/logo-white.png" type="image/png">
+<script src="assets/spectrum/route-motion.js?v=7516d1db"></script>
+<link rel="stylesheet" href="assets/spectrum/site.css?v=24e9dd49"><link rel="stylesheet" href="assets/spectrum/experience.css?v=e390bb6f">
+</head>
+<body class="page-engineering">
+<a class="skip" href="#main">跳到正文</a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="index.html" aria-label="CQuick 首页"><img src="assets/img/logo-white.png" alt="" width="35" height="35"><span>CQuick</span></a>
+    <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" data-menu hidden>菜单 <span aria-hidden="true">+</span></button>
+    <nav class="nav" id="primary-navigation" aria-label="主导航"><a href="competition.html">赛事</a><a href="technology.html" aria-current="true">研发 - 算法组</a><a href="about.html">战队</a><a href="news.html">动态</a><button class="explore-button" type="button" data-open="site-explorer" hidden>探索 <span aria-hidden="true">＋</span></button><a class="nav-join" href="join.html">加入 CQuick <span aria-hidden="true">↗</span></a></nav>
+  </div>
+  <div class="read-progress" aria-hidden="true"></div>
+</header>
+<main id="main" tabindex="-1">
+<section class="intro"><div class="wrap"><div class="eyebrow"><a class="text-link" href="technology.html">技术研发 <span aria-hidden="true">↗</span></a></div><h1>算法组</h1><p>感知、定位、规划与决策</p></div></section><section class="wrap section"><header class="section-head" data-reveal><h2>我们负责什么</h2></header><div class="split" data-reveal><figure class="frame"><img class="" src="assets/spectrum/field-1280.webp" srcset="assets/spectrum/field-640.webp 640w, assets/spectrum/field-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 75vw" width="1280" height="960" alt="三台身穿黄色球衣的足球机器人在场边列队" loading="lazy" decoding="async"><figcaption>赛场列队</figcaption></figure><div class="split-copy"><h3>算法组</h3><p>从场地图像走到定位、路径选择与动作指令。</p></div></div></section><section class="wrap section"><header class="section-head" data-reveal><h2>工作过程</h2></header><ol class="steps"><li data-reveal><h3>感知</h3><p>从图像中识别足球、场地边线和其他机器人。</p></li><li data-reveal><h3>选择动作</h3><p>结合观察范围、队友位置和场况，规划下一步移动。</p></li><li data-reveal><h3>验证边界</h3><p>关注遮挡、光照和视角变化。用真实场地观察判断的稳定性。</p></li></ol></section><section class="wrap section"><header class="section-head" data-reveal><h2>感知到动作</h2></header><div class="panel demo" data-reveal><p class="demo-intro">切换处理阶段，从赛场画面中的目标识别走到运动指令。</p><div><div class="tabs" data-tabs hidden role="group" aria-label="切换演示"><button type="button" aria-controls="vision-0" aria-pressed="true">目标检测</button><button type="button" aria-controls="vision-1" aria-pressed="false">场地定位</button><button type="button" aria-controls="vision-2" aria-pressed="false">动作规划</button></div><div class="tab-panel" id="vision-0"><figure class="vision-scene detect"><img class="" src="assets/spectrum/field-1280.webp" srcset="assets/spectrum/field-640.webp 640w, assets/spectrum/field-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 75vw" width="1280" height="960" alt="三台身穿黄色球衣的足球机器人在场边列队" loading="lazy" decoding="async"><i aria-hidden="true"></i><figcaption>观察可见的足球和机器人。 <small>叠加效果为示意</small></figcaption></figure></div><div class="tab-panel" id="vision-1"><figure class="vision-scene locate"><img class="" src="assets/spectrum/field-1280.webp" srcset="assets/spectrum/field-640.webp 640w, assets/spectrum/field-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 75vw" width="1280" height="960" alt="三台身穿黄色球衣的足球机器人在场边列队" loading="lazy" decoding="async"><i aria-hidden="true"></i><figcaption>结合已知场地线索估计位置。 <small>叠加效果为示意</small></figcaption></figure></div><div class="tab-panel" id="vision-2"><figure class="vision-scene plan"><img class="" src="assets/spectrum/field-1280.webp" srcset="assets/spectrum/field-640.webp 640w, assets/spectrum/field-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 75vw" width="1280" height="960" alt="三台身穿黄色球衣的足球机器人在场边列队" loading="lazy" decoding="async"><i aria-hidden="true"></i><figcaption>选择下一步的行走路线。 <small>叠加效果为示意</small></figcaption></figure></div></div></div></section>
+</main>
+<footer class="footer"><div class="wrap footer-main">
+  <div><a class="brand" href="index.html" aria-label="CQuick 首页"><img src="assets/img/logo-white.png" alt="" width="35" height="35"><span>CQuick</span></a><p>重庆大学足球机器人战队</p></div>
+  <nav aria-label="站点索引"><a href="competition.html">赛事</a><a href="technology.html">研发</a><a href="about.html">战队</a><a href="news.html">动态</a><a href="join.html">加入 CQuick</a></nav>
+  <a class="back-top" href="#main">回到顶部 ↑</a>
+</div></footer>
+<dialog class="drawer" id="site-explorer" aria-labelledby="site-explorer-title"><header><h2 id="site-explorer-title">探索 CQuick</h2><form method="dialog"><button type="submit" class="button" autofocus>关闭 <span aria-hidden="true">×</span></button></form></header><div class="explore-grid"><figure class="frame"><img class="" src="assets/spectrum/field-1280.webp" srcset="assets/spectrum/field-640.webp 640w, assets/spectrum/field-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 75vw" width="1280" height="960" alt="三台身穿黄色球衣的足球机器人在场边列队" loading="lazy" decoding="async"><figcaption>赛场列队</figcaption></figure><div><h3>赛事</h3><a class="text-link" href="competition.html">赛季档案 <span aria-hidden="true">↗</span></a><a class="text-link" href="competition-gallery.html">赛场影像 <span aria-hidden="true">↗</span></a><a class="text-link" href="news-detail.html">参赛纪实 <span aria-hidden="true">↗</span></a></div><div><h3>研发</h3><a class="text-link" href="technology.html">研发总览 <span aria-hidden="true">↗</span></a><a class="text-link" href="technology.html#portfolio">作品集 <span aria-hidden="true">↗</span></a><a class="text-link" href="tech-rd.html">工程过程 <span aria-hidden="true">↗</span></a><a class="text-link" href="robot.html">机器人档案 <span aria-hidden="true">↗</span></a></div><div><h3>战队</h3><a class="text-link" href="about.html">认识 CQuick <span aria-hidden="true">↗</span></a><a class="text-link" href="about-team.html">团队分工 <span aria-hidden="true">↗</span></a><a class="text-link" href="join.html">招新指南 <span aria-hidden="true">↗</span></a></div></div></dialog>
+<script defer src="assets/spectrum/site.js?v=40b89c28"></script><script defer src="assets/spectrum/experience.js?v=77cc22fc"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="边路推进、中路配合和高位逼抢的足球机器人示意回放。">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="战术板 · CQuick">
+<meta property="og:description" content="边路推进、中路配合和高位逼抢的足球机器人示意回放。">
+<title>战术板 · CQuick</title>
+<link rel="icon" href="assets/img/logo-white.png" type="image/png">
+<script src="assets/spectrum/route-motion.js?v=7516d1db"></script>
+<link rel="stylesheet" href="assets/spectrum/site.css?v=24e9dd49"><link rel="stylesheet" href="assets/spectrum/experience.css?v=e390bb6f"><link rel="stylesheet" href="assets/spectrum/widgets.css?v=ca0fa268">
+</head>
+<body class="page-engineering">
+<a class="skip" href="#main">跳到正文</a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="index.html" aria-label="CQuick 首页"><img src="assets/img/logo-white.png" alt="" width="35" height="35"><span>CQuick</span></a>
+    <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" data-menu hidden>菜单 <span aria-hidden="true">+</span></button>
+    <nav class="nav" id="primary-navigation" aria-label="主导航"><a href="competition.html">赛事</a><a href="technology.html" aria-current="true">研发 - 战术板</a><a href="about.html">战队</a><a href="news.html">动态</a><button class="explore-button" type="button" data-open="site-explorer" hidden>探索 <span aria-hidden="true">＋</span></button><a class="nav-join" href="join.html">加入 CQuick <span aria-hidden="true">↗</span></a></nav>
+  </div>
+  <div class="read-progress" aria-hidden="true"></div>
+</header>
+<main id="main" tabindex="-1">
+<section class="intro"><div class="wrap"><div class="eyebrow"><a class="text-link" href="technology.html">技术研发 <span aria-hidden="true">↗</span></a></div><h1>战术板</h1><p>选择战术并逐步查看跑位与传球。</p></div></section><section class="wrap section"><header class="section-head" data-reveal><h2>足球机器人战术演示</h2></header><div class="tactics" data-tactics="">
+<div class="tactics__visual">
+<div aria-hidden="true" class="pitch">
+<div class="pitch__boundary"></div>
+<span class="pitch__halfway"></span>
+<span class="pitch__circle"></span>
+<span class="pitch__box pitch__box--left"></span>
+<span class="pitch__box pitch__box--right"></span>
+<span class="pitch__net pitch__net--left"></span>
+<span class="pitch__net pitch__net--right"></span>
+<span class="pitch__route" data-pitch-route=""></span>
+<span class="pitch__marker" data-marker="" style="--x:20%;--y:51%">1</span>
+<span class="pitch__marker" data-marker="" style="--x:40%;--y:29%">2</span>
+<span class="pitch__marker" data-marker="" style="--x:47%;--y:68%">3</span>
+<span class="pitch__marker pitch__marker--opponent" data-marker="" style="--x:59%;--y:49%">A</span>
+<span class="pitch__marker pitch__marker--opponent" data-marker="" style="--x:77%;--y:62%">B</span>
+<span class="pitch__marker pitch__ball" data-marker="" style="--x:24%;--y:49%"></span>
+</div>
+<div aria-label="球场图例" class="tactics__legend">
+<span>己方机器人</span><span>对方机器人</span><span>足球</span>
+</div>
+</div>
+<div class="tactics__panel">
+<div aria-label="选择演示战术" class="tactics__modes" data-tactics-controls="" hidden="" role="group">
+<button aria-pressed="true" data-tactic="wing" type="button">边路推进</button>
+<button aria-pressed="false" data-tactic="center" type="button">中路配合</button>
+<button aria-pressed="false" data-tactic="press" type="button">高位逼抢</button>
+</div>
+<div aria-atomic="true" aria-live="polite" class="tactics__readout">
+<p class="tactics__step" data-tactics-step="">01 / 04</p>
+<h3 data-tactics-phase="">后场控球</h3>
+<p data-tactics-description="">1 号机器人控球，2 号机器人向边线接应，3 号机器人在中路牵制。</p>
+</div>
+<div aria-label="跳到演示步骤" class="tactics__timeline" data-tactics-controls="" hidden="" role="group">
+<button aria-label="步骤 1" aria-pressed="true" data-tactics-frame="0" type="button">01</button>
+<button aria-label="步骤 2" aria-pressed="false" data-tactics-frame="1" type="button">02</button>
+<button aria-label="步骤 3" aria-pressed="false" data-tactics-frame="2" type="button">03</button>
+<button aria-label="步骤 4" aria-pressed="false" data-tactics-frame="3" type="button">04</button>
+</div>
+<div class="tactics__transport" data-tactics-controls="" hidden="">
+<button class="btn btn--accent" data-tactics-play="" type="button"><span data-tactics-play-label="">播放演示</span> <span aria-hidden="true">▶</span></button>
+<button class="btn btn--ghost" data-tactics-reset="" type="button">重置 <span aria-hidden="true">↺</span></button>
+</div>
+<p class="tactics__note">示意跑位，用于说明机器人间的协作。</p>
+</div>
+</div></section>
+</main>
+<footer class="footer"><div class="wrap footer-main">
+  <div><a class="brand" href="index.html" aria-label="CQuick 首页"><img src="assets/img/logo-white.png" alt="" width="35" height="35"><span>CQuick</span></a><p>重庆大学足球机器人战队</p></div>
+  <nav aria-label="站点索引"><a href="competition.html">赛事</a><a href="technology.html">研发</a><a href="about.html">战队</a><a href="news.html">动态</a><a href="join.html">加入 CQuick</a></nav>
+  <a class="back-top" href="#main">回到顶部 ↑</a>
+</div></footer>
+<dialog class="drawer" id="site-explorer" aria-labelledby="site-explorer-title"><header><h2 id="site-explorer-title">探索 CQuick</h2><form method="dialog"><button type="submit" class="button" autofocus>关闭 <span aria-hidden="true">×</span></button></form></header><div class="explore-grid"><figure class="frame"><img class="" src="assets/spectrum/field-1280.webp" srcset="assets/spectrum/field-640.webp 640w, assets/spectrum/field-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 75vw" width="1280" height="960" alt="三台身穿黄色球衣的足球机器人在场边列队" loading="lazy" decoding="async"><figcaption>赛场列队</figcaption></figure><div><h3>赛事</h3><a class="text-link" href="competition.html">赛季档案 <span aria-hidden="true">↗</span></a><a class="text-link" href="competition-gallery.html">赛场影像 <span aria-hidden="true">↗</span></a><a class="text-link" href="news-detail.html">参赛纪实 <span aria-hidden="true">↗</span></a></div><div><h3>研发</h3><a class="text-link" href="technology.html">研发总览 <span aria-hidden="true">↗</span></a><a class="text-link" href="technology.html#portfolio">作品集 <span aria-hidden="true">↗</span></a><a class="text-link" href="tech-rd.html">工程过程 <span aria-hidden="true">↗</span></a><a class="text-link" href="robot.html">机器人档案 <span aria-hidden="true">↗</span></a></div><div><h3>战队</h3><a class="text-link" href="about.html">认识 CQuick <span aria-hidden="true">↗</span></a><a class="text-link" href="about-team.html">团队分工 <span aria-hidden="true">↗</span></a><a class="text-link" href="join.html">招新指南 <span aria-hidden="true">↗</span></a></div></div></dialog>
+<script defer src="assets/spectrum/site.js?v=40b89c28"></script><script defer src="assets/spectrum/experience.js?v=77cc22fc"></script><script defer src="assets/spectrum/tactics.js?v=c8275b94"></script>
+</body>
+</html>
