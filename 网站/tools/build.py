@@ -40,7 +40,7 @@ GROUPS = {
     'control': ('电控组', '嵌入式开发与运动控制', 'lab', '步态与反馈', '拖动步频，观察示意步态的周期和响应曲线。'),
     'hardware': ('硬件组', '电路设计、供电与信号', 'workbench', '供电与信号路径', '切换路径，观察电源、计算单元、驱动和关节之间的关系。'),
     'vision': ('算法组', '感知、定位、规划与决策', 'field', '感知到动作', '切换处理阶段，从赛场画面中的目标识别走到运动指令。'),
-    'media': ('宣运组', '赛场拍摄、内容制作与团队传播', 'team', '从现场到战报', '逐步查看宣运组如何从赛场记录里组织图片与文字。'),
+    'media': ('宣运组', '拍摄、平面设计、账号运营与团队传播', 'team', '从现场到战报', '逐步查看宣运组如何从赛场记录里组织图片与文字。'),
 }
 NAV = [('competition.html','赛事','competition'),('technology.html','研发','engineering'),('about.html','战队','team'),('news.html','动态','journal')]
 # Sub-pages show as "<section> - <module>" in the top navigation.
