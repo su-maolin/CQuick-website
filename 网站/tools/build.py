@@ -101,6 +101,7 @@ def layout(file, title, description, body, area, scripts=()):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="{escape(description)}">
 <meta name="theme-color" content="#ffffff">
+<meta name="color-scheme" content="only light">
 <meta property="og:title" content="{escape(title)} · CQuick">
 <meta property="og:description" content="{escape(description)}">
 <title>{title} · CQuick</title>
